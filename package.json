@@ -1,0 +1,39 @@
+{
+  "name": "coord-zip-city",
+  "version": "1.0.12",
+  "description": "Get latitude/longitude for cities & ZIP codes, using a population-weighted centroid. Browser + Node.js, small install, zero dependencies.",
+  "keywords": [
+    "latitude",
+    "longitude",
+    "lat",
+    "long",
+    "lon",
+    "city",
+    "cities",
+    "zipcode",
+    "zip",
+    "code",
+    "population",
+    "weighted",
+    "centroid"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "NuCommunity Nonprofit",
+  "contributors": ["Jake Ware"],
+  "homepage": "https://ctrlvneck.com/software/libs/javascript",
+  "type": "module",
+  "main": "./node.js",
+  "exports": {
+    ".": {
+      "browser": "./browser.js",
+      "node": "./node.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NuCommunity/coord-zip-city"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
